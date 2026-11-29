@@ -60,7 +60,7 @@ mcp = ["cli", "dep:rmcp", "dep:tokio"]
 # discards them.
 [dependencies]
 clap = { version = "4", features = ["derive"], optional = true }
-gix = "0.90.0"
+gix = "0.91"
 apollo-parser = "0.9.0-beta.2"
 prost-types = "0.14"
 protox-parse = "0.10.0"
