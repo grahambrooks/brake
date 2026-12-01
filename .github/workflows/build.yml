@@ -34,7 +34,7 @@ jobs:
       - run: cargo test --all-features --doc --locked
 
   lint:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       # Installs the toolchain (and rustfmt/clippy) pinned in rust-toolchain.toml.
@@ -45,7 +45,7 @@ jobs:
 
   msrv:
     name: msrv — rust-version is the toolchain we build with
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - name: rust-version and rust-toolchain.toml agree
@@ -68,7 +68,7 @@ jobs:
 
   eval-tests:
     name: evaluation matrix
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - run: rustup toolchain install
@@ -79,7 +79,7 @@ jobs:
   # tool gates its own API surface the way it asks consumers to gate theirs.
   self-check:
     name: brake checks itself
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
         with:
@@ -92,7 +92,7 @@ jobs:
   # A tool whose pitch is trust posture should know what it depends on.
   supply-chain:
     name: advisories and licences
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - uses: EmbarkStudios/cargo-deny-action@v2
@@ -104,7 +104,7 @@ jobs:
   # obligation to that consumer, and nothing else here would catch it.
   library-only:
     name: library without the CLI
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - run: rustup toolchain install
@@ -115,7 +115,7 @@ jobs:
   # helpUri to a page that does not describe the rule that fired.
   generated-docs:
     name: generated docs are current
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - run: rustup toolchain install
