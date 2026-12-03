@@ -1,0 +1,6 @@
+# actionlint 1.7.12 predates GitHub's ubuntu-26.04 hosted runner and rejects the
+# label as unknown. Declaring it here keeps the pre-commit actionlint hook useful
+# for everything else; drop this file once actionlint's built-in list has it.
+self-hosted-runner:
+  labels:
+    - ubuntu-26.04
