@@ -1,0 +1,27 @@
+.github/actionlint.yaml
+  s_4a433bdce23195::t_886031b498a02e 1-6
+.github/workflows/build.yml
+  s_4a433bdce23195::t_9e13632bc458d0 28,37,48,71,82,95,107,118
+Cargo.lock
+  s_4a433bdce23195::t_0a30dfc3dd5e49 33,35,48,50,54,56,63,65,67,72,74,78,253,255,465,513,1426,1496,1771,1773,1782,1787,1789,1796,1798,1945,2020,2032,2049,2051,2216,2218,2243,2245,2282,2485,2526,2573,2824,2839-2844,2851-2860,2876
+Cargo.toml
+  s_4a433bdce23195::t_18ef4a8661e382 25
+rust-toolchain.toml
+  s_4a433bdce23195::t_5ea4de3f3c3a31 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2d8b66f920029d7050c207be7e7dc35f8d6987a4",
+  "prompts": {},
+  "sessions": {
+    "s_4a433bdce23195": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4a433bdce23195",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
